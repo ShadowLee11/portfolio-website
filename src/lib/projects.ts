@@ -175,6 +175,28 @@ export const PROJECTS: Project[] = [
     repo: "realtime-analytics-pipeline",
     featured: true,
   },
+  {
+    slug: "realtime-messaging-app",
+    name: "Relay — Realtime Messaging App",
+    tagline: "Team chat with channels, DMs, reactions & typing indicators",
+    description:
+      "Local-first team messaging app with seeded channels and direct messages, a pure event reducer for message, reaction, typing, read and delete events, unread badges, message search with highlighting, simulated teammate replies, and cross-tab sync via BroadcastChannel.",
+    category: "realtime",
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "BroadcastChannel", "Vitest"],
+    highlights: ["Channels, DMs & unread badges", "Reactions, typing & read state", "BroadcastChannel cross-tab sync"],
+    repo: "realtime-messaging-app",
+  },
+  {
+    slug: "quiz-education-app",
+    name: "QuizNest — Quiz & Education App",
+    tagline: "Timed quizzes, results analysis, leaderboard & JSON packs",
+    description:
+      "Local-first quiz app with built-in and custom quizzes across categories, single-choice, multi-select and true/false questions, a countdown timer with auto-submit, question-by-question results analysis, a local leaderboard, and validated JSON import/export.",
+    category: "fullstack",
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "localStorage", "Vitest"],
+    highlights: ["Timed player with auto-submit", "Per-question results analysis", "JSON quiz pack import / export"],
+    repo: "quiz-education-app",
+  },
 ];
 
 export const ALL_SKILLS: string[] = Array.from(new Set(PROJECTS.flatMap((p) => p.stack))).sort();

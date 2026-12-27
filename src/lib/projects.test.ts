@@ -14,7 +14,7 @@ describe("portfolio project data", () => {
   it("contains unique slugs and public repo links", () => {
     const slugs = PROJECTS.map((p) => p.slug);
     expect(new Set(slugs).size).toBe(slugs.length);
-    expect(PROJECTS.length).toBeGreaterThanOrEqual(13);
+    expect(PROJECTS.length).toBeGreaterThanOrEqual(15);
     for (const p of PROJECTS) {
       expect(p.repo).toMatch(/^[a-z0-9-]+$/);
       expect(repoUrl(p.repo)).toBe(`https://github.com/ShadowLee11/${p.repo}`);
@@ -50,7 +50,8 @@ describe("filterProjects", () => {
 
   it("matches free-text queries across name, stack, and description", () => {
     expect(filterProjects(PROJECTS, { query: "queue" }).map((p) => p.slug)).toContain("distributed-task-queue");
-    expect(filterProjects(PROJECTS, { query: "broadcastchannel" }).map((p) => p.slug)).toEqual(["realtime-collab-board"]);
+    expect(filterProjects(PROJECTS, { query: "broadcastchannel" }).map((p) => p.slug)).toEqual(["realtime-collab-board", "realtime-messaging-app"]);
+    expect(filterProjects(PROJECTS, { query: "quiz pack" }).map((p) => p.slug)).toEqual(["quiz-education-app"]);
     expect(filterProjects(PROJECTS, { query: "zzzz-no-match" })).toEqual([]);
   });
 

@@ -6,7 +6,7 @@ Only publicly known project information is used — no invented personal details
 
 ## Features
 
-- **Project showcase** — 13 project cards (CiteRAG RAG chatbot, OpsLedger SaaS dashboard, Korean Job Analyzer extension, AI PR Reviewer, Realtime Collab Board, AI Resume & ATS Analyzer, Job Application Tracker, Ecommerce Storefront, FinPulse Expense Tracker PWA, URL Shortener & Analytics, LLM Eval Platform, TaskFlow Distributed Task Queue, StreamPulse Realtime Analytics Pipeline) with stack badges, highlights, and GitHub links.
+- **Project showcase** - 15 project cards (CiteRAG RAG chatbot, OpsLedger SaaS dashboard, Korean Job Analyzer extension, AI PR Reviewer, Realtime Collab Board, AI Resume & ATS Analyzer, Job Application Tracker, Ecommerce Storefront, FinPulse Expense Tracker PWA, URL Shortener & Analytics, LLM Eval Platform, TaskFlow Distributed Task Queue, StreamPulse Realtime Analytics Pipeline, Relay Realtime Messaging App, QuizNest Quiz & Education App) with stack badges, highlights, and GitHub links.
 - **Search, category and technology filters** — instant client-side filtering plus featured-first sorting.
 - **Skills section** — technologies applied across the projects, ranked by frequency, plus role-oriented capability cards.
 - **Dark / light mode** — persisted in `localStorage`, defaults to dark, respects the `.dark` class on `<html>`.
