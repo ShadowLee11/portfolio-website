@@ -1,6 +1,6 @@
-# ShadowLee11 — Portfolio Website
+# A D M Tanim Tasnam (ShadowLee11) — Portfolio Website
 
-A responsive, local-first personal portfolio built with **Next.js 16 (App Router)**, **TypeScript**, and **Tailwind CSS v4**. It showcases the public GitHub projects under [`ShadowLee11`](https://github.com/ShadowLee11) with descriptions, tech stacks, highlights, and direct repository links.
+A responsive, local-first personal portfolio for **A D M Tanim Tasnam** ([`ShadowLee11`](https://github.com/ShadowLee11)), built with **Next.js 16 (App Router)**, **TypeScript**, and **Tailwind CSS v4**. It showcases the public GitHub projects under [`ShadowLee11`](https://github.com/ShadowLee11) with descriptions, tech stacks, highlights, and direct repository links.
 
 Only publicly known project information is used — no invented personal details, no tracking, and no external services.
 

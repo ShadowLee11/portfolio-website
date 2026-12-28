@@ -2,15 +2,15 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 const SITE_URL = "https://github.com/ShadowLee11";
-const TITLE = "ShadowLee11 — Full-Stack & AI Engineering Portfolio";
+const TITLE = "A D M Tanim Tasnam — Full-Stack & AI Engineering Portfolio";
 const DESCRIPTION =
-  "Portfolio of 13+ local-first full-stack, AI, realtime, and systems projects built with Next.js and TypeScript — including a RAG document chatbot, SaaS ops dashboard, LLM eval platform, distributed task queue, and realtime analytics pipeline.";
+  "Portfolio of A D M Tanim Tasnam (ShadowLee11): 15 local-first full-stack, AI, realtime, and systems projects built with Next.js and TypeScript — including a RAG document chatbot, SaaS ops dashboard, LLM eval platform, distributed task queue, and realtime analytics pipeline.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default: TITLE,
-    template: "%s · ShadowLee11 Portfolio",
+    template: "%s · A D M Tanim Tasnam Portfolio",
   },
   description: DESCRIPTION,
   keywords: [
@@ -25,14 +25,16 @@ export const metadata: Metadata = {
     "distributed systems",
     "realtime analytics",
     "ShadowLee11",
+    "A D M Tanim Tasnam",
   ],
-  authors: [{ name: "ShadowLee11", url: SITE_URL }],
-  creator: "ShadowLee11",
+  authors: [{ name: "A D M Tanim Tasnam", url: SITE_URL }],
+  creator: "A D M Tanim Tasnam",
+  publisher: "A D M Tanim Tasnam",
   openGraph: {
     type: "website",
     title: TITLE,
     description: DESCRIPTION,
-    siteName: "ShadowLee11 Portfolio",
+    siteName: "A D M Tanim Tasnam Portfolio",
     url: SITE_URL,
   },
   twitter: {

@@ -127,7 +127,7 @@ export default function Home() {
             <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-indigo-500 to-violet-600 text-xs font-bold text-white shadow-sm shadow-indigo-500/30">
               SL
             </span>
-            <span className="text-sm font-semibold tracking-tight">ShadowLee11 · Portfolio</span>
+            <span className="text-sm font-semibold tracking-tight">A D M Tanim Tasnam</span>
           </a>
           <nav className="hidden items-center gap-6 text-sm text-slate-600 dark:text-slate-300 md:flex" aria-label="Section navigation">
             <a href="#projects" className="hover:text-indigo-600 dark:hover:text-indigo-300 transition">Projects</a>
@@ -162,12 +162,15 @@ export default function Home() {
             <span className="inline-flex items-center gap-1.5 rounded-full border border-indigo-500/25 bg-indigo-500/10 px-3 py-1 text-xs font-medium text-indigo-700 dark:text-indigo-300">
               <Sparkles className="h-3.5 w-3.5" /> Local-first · zero paid services · fully tested
             </span>
-            <h1 className="mt-5 text-4xl font-extrabold tracking-tight sm:text-6xl">
+            <p className="mt-6 font-mono text-sm font-semibold uppercase tracking-[0.18em] text-indigo-600 dark:text-indigo-300">
+              A D M Tanim Tasnam
+            </p>
+            <h1 className="mt-2 text-4xl font-extrabold tracking-tight sm:text-6xl">
               Full-stack &amp; AI projects,
               <span className="bg-gradient-to-r from-indigo-500 via-violet-500 to-sky-500 bg-clip-text text-transparent"> shipped end to end.</span>
             </h1>
             <p className="mt-5 text-base leading-relaxed text-slate-600 dark:text-slate-300 sm:text-lg">
-              I build practical software with{" "}
+              I&apos;m <span className="font-semibold text-slate-900 dark:text-slate-100">A D M Tanim Tasnam</span> — I build practical software with{" "}
               <span className="font-semibold text-slate-900 dark:text-slate-100">Next.js and TypeScript</span> — from a local RAG
               document chatbot and an LLM evaluation workbench to a priority task queue and a realtime analytics pipeline. Every
               project below is open source on GitHub, with tests, CI, and documentation.
@@ -449,7 +452,7 @@ export default function Home() {
 
       <footer className="border-t border-slate-200 py-8 dark:border-slate-800">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 text-xs text-slate-500 dark:text-slate-400 sm:flex-row sm:px-6">
-          <span>Built with Next.js, TypeScript, and Tailwind CSS · local-first, no tracking.</span>
+          <span>© 2026 A D M Tanim Tasnam · Built with Next.js, TypeScript, and Tailwind CSS · local-first, no tracking.</span>
           <a href={`https://github.com/${GITHUB_USERNAME}`} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 hover:text-indigo-600 dark:hover:text-indigo-300">
             <Code2 className="h-3.5 w-3.5" /> ShadowLee11
           </a>
