@@ -4,6 +4,16 @@ A responsive, local-first personal portfolio built with **Next.js 16 (App Router
 
 Only publicly known project information is used — no invented personal details, no tracking, and no external services.
 
+**Live demo:** https://portfolio-website-one-alpha-8dsm88xw81.vercel.app
+
+## Screenshots
+
+Real captures of the live demo above (Chrome headless, viewport 1440×900 and 390×844).
+
+| Desktop — 1440×900 | Mobile — 390×844 |
+| --- | --- |
+| <img src="docs/screenshots/home-desktop.png" alt="Portfolio home page on desktop: hero, stats and project filters" width="720" /> | <img src="docs/screenshots/home-mobile.png" alt="Portfolio home page on mobile: stacked hero, stats and project section" width="300" /> |
+
 ## Features
 
 - **Project showcase** - 15 project cards (CiteRAG RAG chatbot, OpsLedger SaaS dashboard, Korean Job Analyzer extension, AI PR Reviewer, Realtime Collab Board, AI Resume & ATS Analyzer, Job Application Tracker, Ecommerce Storefront, FinPulse Expense Tracker PWA, URL Shortener & Analytics, LLM Eval Platform, TaskFlow Distributed Task Queue, StreamPulse Realtime Analytics Pipeline, Relay Realtime Messaging App, QuizNest Quiz & Education App) with stack badges, highlights, and GitHub links.
